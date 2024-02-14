@@ -9,6 +9,7 @@ Matrix is an open standard for interoperable, decentralized, real-time communica
 ### 1. Access the Homeserver
    - Open your preferred web browser.
    - Navigate to the homeserver where the Matrix user account was created. This may be a custom homeserver or a public one like matrix.org.
+   - Alternatively, you can access app.element.io, log in there and look in the account settings for "Delete account"
 
 ### 2. Log In
    - Log in to the homeserver using the credentials associated with the Matrix user account you wish to delete.
